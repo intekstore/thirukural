@@ -1,0 +1,95 @@
+{
+ "name": "Thirukural",
+ "category": "Education",
+ "tagline": "One Thirukkural a day with meaning, picture stories and Tamil voice.",
+ "icon": "assets/icon-512.png",
+ "features": [
+  [
+   "A kural a day",
+   "Read it with its meaning in Tamil.",
+   "book-open"
+  ],
+  [
+   "Picture stories",
+   "Follow a story for selected kurals.",
+   "images"
+  ],
+  [
+   "Listen in Tamil",
+   "Uses recordings or your phone’s voice.",
+   "volume-high"
+  ],
+  [
+   "Streak",
+   "Keep your daily habit going.",
+   "fire"
+  ],
+  [
+   "Daily reminder",
+   "An optional notification.",
+   "bell"
+  ],
+  [
+   "Tamil or English menus",
+   "Pick the one you prefer.",
+   "language"
+  ]
+ ],
+ "shots": [
+  [
+   "assets/screenshots/1_language.png",
+   "Choose a language"
+  ],
+  [
+   "assets/screenshots/2_today.png",
+   "Today’s kural"
+  ],
+  [
+   "assets/screenshots/3_story.png",
+   "Picture story"
+  ],
+  [
+   "assets/screenshots/4_english_menu.png",
+   "English menu"
+  ],
+  [
+   "assets/screenshots/5_voice_help.png",
+   "Voice help"
+  ],
+  [
+   "assets/screenshots/6_library.png",
+   "Library"
+  ],
+  [
+   "assets/screenshots/7_about.png",
+   "About"
+  ]
+ ],
+ "shotsNote": "",
+ "privacy": [
+  [
+   "What we collect",
+   "Nothing. The app has no accounts, ads, analytics or internet permission."
+  ],
+  [
+   "On your device",
+   "Menu language, start date, streak and read history are stored on your phone. Android backup may copy them to your backup account."
+  ],
+  [
+   "Permissions",
+   "Notifications for the optional daily kural, and run at startup to restore that reminder."
+  ],
+  [
+   "Voice",
+   "Text is passed to your phone’s text-to-speech engine, which follows its provider’s privacy policy."
+  ],
+  [
+   "Children",
+   "No personal information is collected from anyone, including children."
+  ],
+  [
+   "Deleting data",
+   "Clear the app’s storage or uninstall it. Backups are managed in your phone’s settings."
+  ]
+ ]
+}
